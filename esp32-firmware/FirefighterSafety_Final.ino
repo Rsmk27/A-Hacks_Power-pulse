@@ -37,8 +37,8 @@ String firebaseAuth = "YOUR_FIREBASE_DB_SECRET_OR_LEAVE_EMPTY";
 #define GPS_BAUD_RATE       9600
 
 // ================= GPS FALLBACK (used only when no live fix) =================
-const double DEFAULT_LAT = 16.508981286911585;
-const double DEFAULT_LNG = 80.65806564630255;
+const double DEFAULT_LAT = 16.524151;
+const double DEFAULT_LNG = 80.613785;
 
 // ================= MOVEMENT THRESHOLDS =================
 #define WARN_SECONDS       10

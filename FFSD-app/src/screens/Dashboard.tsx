@@ -10,14 +10,14 @@ import AlarmPlayer, { AlarmPlayerRef } from '../components/AlarmPlayer';
 
 const DEVICE_IDS = ['firefighter_01', 'firefighter_02'];
 
-const DEFAULT_COORDS = { lat: 16.508948062198765, lng: 80.65804243873862 };
+const DEFAULT_COORDS = { lat: 16.524151, lng: 80.613785 };
 
 const DEFAULT_ZONES: GeofenceZone[] = [
     {
         id: 'safe-command',
         name: 'Command Safe Zone',
         type: 'SAFE',
-        center: { lat: 16.508948062198765, lng: 80.65804243873862 },
+        center: { lat: 16.524151, lng: 80.613785 },
         radiusMeters: 500,
     },
     {

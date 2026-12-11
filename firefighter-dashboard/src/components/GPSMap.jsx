@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import maplibregl from "maplibre-gl";
 
-const DEFAULT_CENTER = [16.508981286911585, 80.65806564630255];
+const DEFAULT_CENTER = [16.524151, 80.613785];
 const OPEN_VECTOR_STYLE_URL = "https://tiles.openfreemap.org/styles/liberty";
 const RASTER_FALLBACK_STYLE = {
   version: 8,

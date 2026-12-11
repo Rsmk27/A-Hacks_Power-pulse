@@ -75,7 +75,7 @@ const MapLibreHTML = `
         let lastAutoCenterAt = 0;
         let lastSelectedUnitId = null;
         let selectedUnit = null;
-        let latestCoords = [80.658042, 16.508948];
+        let latestCoords = [80.613785, 16.524151];
         
         const STYLES = {
             dark: 'https://tiles.openfreemap.org/styles/dark',
@@ -403,7 +403,7 @@ const MapLibreHTML = `
                 currentLayer = data.layerType || 'vector';
                 currentOffline = !!data.offlineMode;
                 const first = data.units?.[0];
-                latestCoords = first ? [first.lng, first.lat] : [80.658042, 16.508948];
+                latestCoords = first ? [first.lng, first.lat] : [80.613785, 16.524151];
                 
                 let initialStyle = currentOffline
                     ? STYLES.offline
